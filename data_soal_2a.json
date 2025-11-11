@@ -1,0 +1,169 @@
+{
+  "suhumax": 77.7,
+  "suhumin": 23.5,
+  "suhurata": 57.86,
+  "nilai_suhu_max_humid_max": [
+    {
+      "idx": 97,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 833,
+      "timestamp": "2025-11-11T09:01:46.000Z"
+    },
+    {
+      "idx": 98,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 833,
+      "timestamp": "2025-11-11T09:01:52.000Z"
+    },
+    {
+      "idx": 99,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 833,
+      "timestamp": "2025-11-11T09:01:59.000Z"
+    },
+    {
+      "idx": 100,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 833,
+      "timestamp": "2025-11-11T09:02:09.000Z"
+    },
+    {
+      "idx": 101,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 295,
+      "timestamp": "2025-11-11T09:02:15.000Z"
+    },
+    {
+      "idx": 102,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:02:21.000Z"
+    },
+    {
+      "idx": 103,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:02:27.000Z"
+    },
+    {
+      "idx": 104,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:02:33.000Z"
+    },
+    {
+      "idx": 105,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:02:39.000Z"
+    },
+    {
+      "idx": 106,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:02:44.000Z"
+    },
+    {
+      "idx": 107,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:02:50.000Z"
+    },
+    {
+      "idx": 108,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:02:56.000Z"
+    },
+    {
+      "idx": 109,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:03:01.000Z"
+    },
+    {
+      "idx": 110,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:03:06.000Z"
+    },
+    {
+      "idx": 111,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:03:20.000Z"
+    },
+    {
+      "idx": 112,
+      "suhun": 77.7,
+      "humid": 100,
+      "kecerahan": 221,
+      "timestamp": "2025-11-11T09:03:26.000Z"
+    }
+  ],
+  "month_year_max": [
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    },
+    {
+      "month_year": "11-2025"
+    }
+  ]
+}

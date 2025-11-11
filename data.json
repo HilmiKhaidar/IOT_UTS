@@ -1,0 +1,161 @@
+{
+  "summary": {
+    "min_suhu": 0,
+    "max_suhu": 30,
+    "avg_suhu": 3.13
+  },
+  "data": [
+    {
+      "id": 19,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:46:13.000Z"
+    },
+    {
+      "id": 18,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:42:45.000Z"
+    },
+    {
+      "id": 17,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:39:44.000Z"
+    },
+    {
+      "id": 16,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:36:02.000Z"
+    },
+    {
+      "id": 15,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:35:57.000Z"
+    },
+    {
+      "id": 14,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:35:51.000Z"
+    },
+    {
+      "id": 13,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:35:39.000Z"
+    },
+    {
+      "id": 12,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:35:33.000Z"
+    },
+    {
+      "id": 11,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:34:56.000Z"
+    },
+    {
+      "id": 10,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:33:52.000Z"
+    },
+    {
+      "id": 9,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:33:44.000Z"
+    },
+    {
+      "id": 8,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:33:34.000Z"
+    },
+    {
+      "id": 7,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:33:13.000Z"
+    },
+    {
+      "id": 6,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:33:07.000Z"
+    },
+    {
+      "id": 5,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:32:45.000Z"
+    },
+    {
+      "id": 4,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:32:22.000Z"
+    },
+    {
+      "id": 3,
+      "suhu": null,
+      "humidity": null,
+      "lux": null,
+      "standby": null,
+      "timestamp": "2025-11-11T07:32:09.000Z"
+    },
+    {
+      "id": 2,
+      "suhu": 29.5,
+      "humidity": 60.3,
+      "lux": 400,
+      "standby": null,
+      "timestamp": "2025-11-11T06:48:09.000Z"
+    },
+    {
+      "id": 1,
+      "suhu": 30,
+      "humidity": 23,
+      "lux": 31,
+      "standby": null,
+      "timestamp": "2025-11-11T06:43:49.000Z"
+    }
+  ]
+}
